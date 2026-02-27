@@ -1,0 +1,476 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+}
+nav{
+    background-color: #B1B2FF;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    position: fixed;
+    top: -4px;
+}
+#logo{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#logo>h1{
+    font-weight: 800;
+    color: black;
+    text-shadow: 6px 6px 2px burlywood;
+}
+#navlist{
+    height: 100%;
+    width: 60%;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+#navlist ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    width: 80%;
+}
+#navlist>ul>li>a{
+    color: black;
+    text-decoration: none;
+}
+#navlist>ul>li>a:hover{
+    border-bottom: 2px dashed chocolate;
+    color: chocolate;
+    transition: 0.5s;
+}
+#navlist>ul>li>a:focus{
+    background-color: #fff;
+}
+nav>.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 20%;
+}
+nav>.btn>button{
+    border: none;
+    border-radius: 30px;
+}
+nav>.btn>button>a{
+    background-color: #B1B2FF;
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+    border: gray 1px solid;
+    text-decoration: none;
+}
+nav>.btn>button>a:hover{
+    background-color: #fff;
+    transition: 1.5s;
+}
+#first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+#first>.left{
+    height: 100%;
+    width: 50%;
+    padding: 50px;
+}
+.right{
+    height: 100%;
+    width: 50%;
+    padding: 150px 200px;
+}
+.right>img{
+    border-radius: 50%;
+    height: 250px;
+    width: 250px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    margin: -125px 0px 0px -125px;
+    /* padding: 150px 200px; */
+    animation: surya 6s infinite linear alternate;
+    z-index: -1;
+}
+@keyframes surya{
+    0%{
+        transform: skew(-5deg);
+    }
+    50%{
+        transform: skew(5deg);
+    }
+    100%{
+        transform: skew(0deg);
+    }
+}
+.left>h1{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #AAC4FF;
+    display: inline-block;
+    margin-bottom: 30px;
+    margin-top: 70px;
+    padding: 8px;
+}
+.iam{
+    font-size: 60px;
+    color: #B1B2FF;
+}
+#typed2{
+    font-size: 25px;
+    color: aquamarine;
+}
+.left>p{
+    text-align: justify;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.leftbtn>button{
+    text-align: right;
+    margin-right: 50px;
+    padding: 8px;
+    border-radius: 30px;
+    background-color: #B1B2FF;
+    cursor: pointer;
+    border: none;
+}
+.leftbtn>button:hover{
+    box-shadow: 3px 3px 3px 3px gray;
+    transition: 2s;
+    color: purple;
+    background-color: #fff;
+}
+.lefticon>a>i{
+    margin-top: 40px;
+    font-size: large;
+    box-shadow: 1px 1px 1px 1px gray;
+    border: 2px solid gray;
+    padding: 8px;
+    border-radius: 18px; 
+    /* color: black; */
+}
+.lefticon>a>i:hover{
+    cursor: pointer;
+    color: blue;
+    transition: 1s;
+    background-color: #AAC4FF;
+}
+.lefticon>a+a{
+    margin-left: 30px;
+}
+#second{
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid red; */
+}
+.secondpage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+#second>h1{
+    text-align: center;
+    color: #B1B2FF;
+}
+.secondpage>.intro{
+    height: 374px;
+    width: 50%;
+    /* border: 3px solid purple; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    box-shadow: 4px 4px 4px 4px #AAC4FF;
+    border-radius: 20px;
+}
+.secondpage>.intro>h1::first-letter{
+    color: #AAC4FF;
+}
+.secondpage>.intro>h1{
+    font-size: 40px;
+
+}
+.secondpage>.intro>p{
+    text-align: center;
+    padding: 10px;
+}
+.secondpage>.skills{
+    height: 374px;
+    width: 50%;
+    /* border: 3px solid purple; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+   
+}
+.secondpage>.skills>dl>dd{
+    margin: 10px;
+    font-size: 25px;
+    background-color: #AAC4FF;
+    text-align: center;
+    border-radius: 30px;
+    color: black;
+}
+.secondpage>.skills>dl{
+    font-size: 40px;
+}
+.secondpage>.skills>dl::first-letter{
+    color: #AAC4FF;
+}
+.secondpage>.intro>button{
+    margin-left: 480px;
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #AAC4FF;
+    border: none;
+}
+.secondpage>.intro>button:hover{
+    box-shadow: 3px 3px 3px 3px gray;
+    transition: 2s;
+    color: purple;
+    background-color: #fff;
+}
+#backtotop{
+    position: fixed;
+    margin-left: 95%;
+    text-decoration: none;
+    font-size: xx-large;
+    border: 2px solid #AAC4FF;
+    background-color: #AAC4FF;
+    /* width: 40px; */
+    text-align: center;
+    /* height: 40px; */
+    bottom: 30px; 
+    padding: 10px;
+    border-radius: 20px;
+}
+#backtotop:focus{
+    background-color: orchid;
+    transition: 0.5s;
+}
+#third{
+    height: 100vh;
+    width: 100%;
+    /* border: 3px solid purple; */
+    margin-top: 2px;
+}
+#third>h1{
+    text-align: center;
+    color: #B1B2FF;
+}
+#third>.same{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 150px;
+}
+#third>.same>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 250px;
+    width: 20%;
+    /* background-color: aqua; */
+    gap: 20px;
+    /* box-shadow: 3px 3px 3px 3px gray;     */
+    border-radius: 18px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+#third>.same>div::after{
+    content: "";
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    background-color: rgba(0, 255, 255, 0.479);
+    height: 100%;
+    width: 100%;
+    transition: bottom 0.5s linear;
+}
+#third>.same>div:hover::after{
+    bottom: 0;
+}
+#third>.same>div>h1::first-letter{
+    color: #B1B2FF;
+}
+#third>.same>div>i{
+    font-size: xx-large;
+}
+#third>.same :hover{
+    background-color: aqua;
+    transition: 2s;
+    transform: scale(1.1);
+}
+#third>.same :hover:first-child{
+    transform: scale(1.1);
+    transition: 2s;
+}
+#third>.same :hover:last-child{
+    transform: scale(1.1);
+    transition: 2s;
+}
+#fourth{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#fourthpage>.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+#fourthpage>.content>p{
+    font-size: 20px;
+    color: #AAC4FF;
+}
+.fourthleft{
+    height: 350px;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    box-shadow: 2px 2px 2px 3px gray;
+    margin-right: 40px;
+    /* background-color: aqua; */
+}
+.fourthleft{
+    background-color: #AAC4FF;
+    color: black;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+.fourthleft::after{
+    content: "";
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    background-color: rgba(0, 255, 255, 0.479);
+    height: 100%;
+    width: 100%;
+    transition: bottom 0.5s linear;
+}
+.fourthleft:hover::after{
+    bottom: 0;
+}
+.fourthleft>h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.fourthleft>h1>i{
+    font-size: small;
+}
+.fourthleft>p{
+    text-align: center;
+}
+.fourthright{
+    height: 350px;
+    width: 35%;
+    margin-left: 20px;
+}
+.fourthright>form>input{
+    height: 50px;
+    width: 45%;
+    border-color: gray;
+    border-radius: 10px;
+    font-size: 18px;
+    padding-left: 20px;
+}
+
+.fourthright>form>input[type="email"]{
+    /* margin-left: 35px; */
+    width: 53%;
+}
+.fourthright>form>textarea{
+    height: 290px;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+/* .fourthright>form>textarea[placeholder]{
+    padding: 10px;
+} */
+.fourthright>button{
+    padding: 20px;
+    border-radius: 10px;
+    background-color: aqua;
+    border: none;
+    margin-top: 10px;
+}
+.fourthright>button:hover{
+    background-color: rgb(6, 95, 95);
+    color: wheat;
+    cursor: pointer;
+    transform:translate3d(40px);
+    transition: 2s;
+}
+#last>.lastclass{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #AAC4FF;
+}
+.lastclass>h1{
+    color: black;
+}
+#last>.lastclass>ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    font-size: x-large;
+}
+#last>.lastclass>ul>li>a{
+    text-decoration: none;
+    color: black;
+}
+#last>.lastclass>ul>li>a:hover{
+    border-bottom: 2px solid saddlebrown;
+}
+#last>.lastclass>p{
+    margin-bottom: 60px;
+    font-size: 23px;
+    color: black;
+}
+.lasticon>i{
+    font-size: x-large;
+    padding: 8px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px 2px gray;
+    color: black;
+}
+.lasticon>i:hover{
+    cursor: pointer;
+    color: blue;
+    font-size: larger;
+}
