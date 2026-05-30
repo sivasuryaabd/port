@@ -12,7 +12,7 @@ nav{
     height: 70px;
     width: 100%;
     display: flex;
-    position: fixed;
+    position: static;
     top: -4px;
 }
 #logo{
@@ -101,7 +101,7 @@ nav>.btn>button>a:hover{
     left: 50%;
     margin: -125px 0px 0px -125px;
     /* padding: 150px 200px; */
-    animation: surya 6s infinite linear alternate;
+    /* animation: surya 6s infinite linear alternate; */
     z-index: -1;
 }
 @keyframes surya{
@@ -225,6 +225,7 @@ nav>.btn>button>a:hover{
     text-align: center;
     border-radius: 30px;
     color: black;
+    padding: 8px 25px;
 }
 .secondpage>.skills>dl{
     font-size: 40px;
@@ -252,7 +253,7 @@ nav>.btn>button>a:hover{
     text-decoration: none;
     font-size: xx-large;
     border: 2px solid #AAC4FF;
-    background-color: #AAC4FF;
+    background-color: whitesmoke;
     /* width: 40px; */
     text-align: center;
     /* height: 40px; */
@@ -473,4 +474,278 @@ nav>.btn>button>a:hover{
     cursor: pointer;
     color: blue;
     font-size: larger;
+}
+
+
+
+/* Responsive */
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width:768px){
+
+    /* NAVBAR */
+
+    nav{
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    #logo,
+    #navlist,
+    nav>.btn{
+        width: 100%;
+    }
+
+    #navlist ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* FIRST SECTION */
+
+    #first{
+        flex-direction: column-reverse;
+        height: auto;
+        padding-top: 180px;
+    }
+
+    #first>.left,
+    #first>.right{
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .left>h1{
+        font-size: 24px;
+    }
+
+    .iam{
+        font-size: 40px;
+    }
+
+    #typed2{
+        font-size: 20px;
+    }
+
+    .left>p{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .right{
+        padding: 20px;
+    }
+
+    .right>img{
+        width: 220px;
+        height: 220px;
+        position: static;
+        margin: auto;
+        display: block;
+    }
+
+    .leftbtn{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .leftbtn>button{
+        margin-right: 0;
+    }
+
+    .lefticon{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .lefticon>a+a{
+        margin-left: 0;
+    }
+
+    /* SECOND SECTION */
+
+    #second{
+        height: auto;
+        padding: 50px 0;
+    }
+
+    .secondpage{
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 50px;
+    }
+
+    .secondpage>.intro,
+    .secondpage>.skills{
+        width: 90%;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .secondpage>.intro>h1{
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .secondpage>.intro>button{
+        margin-left: 0;
+    }
+
+    .secondpage>.skills{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .secondpage>.skills>dl{
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .secondpage>.skills>dl>dd{
+        font-size: 20px;
+    }
+
+    /* THIRD SECTION */
+
+    #third{
+        height: auto;
+        padding: 50px 0;
+    }
+
+    #third>.same{
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 50px;
+    }
+
+    #third>.same>div{
+        width: 90%;
+    }
+
+    /* FOURTH SECTION */
+
+    #fourth{
+        flex-direction: column;
+        height: auto;
+        gap: 40px;
+        padding: 50px 0;
+    }
+
+    .fourthleft,
+    .fourthright{
+        width: 90%;
+        margin: 0;
+    }
+
+    .fourthright>form{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .fourthright>form>input,
+    .fourthright>form>input[type="email"]{
+        width: 100%;
+    }
+
+    .fourthright>form>textarea{
+        height: 200px;
+    }
+
+    .fourthright>button{
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    #last>.lastclass{
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    #last>.lastclass>ul{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .lasticon{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* BACK TO TOP */
+
+    #backtotop{
+        right: 20px;
+        bottom: 20px;
+        margin-left: 0;
+        font-size: 20px;
+        padding: 8px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE DEVICES
+========================= */
+
+@media screen and (max-width:480px){
+
+    .iam{
+        font-size: 32px;
+    }
+
+    #typed2{
+        font-size: 18px;
+    }
+
+    .left>p{
+        font-size: 15px;
+    }
+
+    .right>img{
+        width: 180px;
+        height: 180px;
+    }
+
+    .secondpage>.intro>h1{
+        font-size: 24px;
+    }
+
+    .secondpage>.skills>dl{
+        font-size: 24px;
+    }
+
+    #third>.same>div{
+        height: 220px;
+    }
+
+    .fourthleft{
+        padding: 20px;
+    }
+
+    .fourthleft>h1{
+        font-size: 24px;
+    }
+
+    .fourthleft>p{
+        font-size: 15px;
+    }
+
+    #last>.lastclass>p{
+        font-size: 18px;
+    }
 }
