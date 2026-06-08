@@ -15,6 +15,18 @@ nav{
     position: static;
     top: -4px;
 }
+nav>input[type='checkbox'],#deactivate{
+    display: none;
+}
+#activate,#deactivate{
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+    cursor: pointer;
+    display: none;
+    fill: red;
+}
 #logo{
     height: 100%;
     width: 20%;
@@ -488,25 +500,78 @@ nav>.btn>button>a:hover{
 
     /* NAVBAR */
 
-    nav{
+    #checkbox{
+        display: none;
+    }
+
+    /* nav{
         flex-direction: column;
         height: auto;
         padding: 15px 0;
         gap: 15px;
-    }
+    } */
 
     #logo,
-    #navlist,
+    #activate,
     nav>.btn{
         width: 100%;
     }
-
-    #navlist ul{
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
+    #navlist{
+        position: fixed;
+        right: -100%;
+        top: 10px;
     }
-
+    #activate{
+        display: block;
+        width: 40px;
+        top: 15px;
+    }
+    #logo{
+        width: 50%;
+    }
+    #checkbox:checked ~ #navlist{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        width: 40%;
+        height: 50%;
+        background-color: #B1B2FF;
+        position:fixed;
+        top: 10px;
+        right: 0;
+        z-index: 12;
+        transition: 0.75s ease-out;
+    }
+    #navlist ul{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    #navlist ul li{
+        padding: 20px;
+        cursor: pointer;
+    }
+    #navlist ul li::first-letter{
+        font-size: 32px;
+        color: red;
+    }
+    #checkbox:checked ~ #deactivate{
+        display: block;
+        z-index: 13;
+    }
+    #checkbox:checked ~ #overlay{
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        z-index: 9;
+    }
+    nav>.btn>button>a{
+        /* width: 70px; */
+        /* font-size: 11px; */
+    }
     /* FIRST SECTION */
 
     #first{
@@ -703,7 +768,6 @@ nav>.btn>button>a:hover{
 ========================= */
 
 @media screen and (max-width:480px){
-
     .iam{
         font-size: 32px;
     }
